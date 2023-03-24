@@ -24,6 +24,11 @@ These were used as the references for the phone number data for each country.
 - https://www.bipt.be/operators/publication/database-with-reserved-and-allocated-numbers
 - https://en.wikipedia.org/wiki/Telephone_numbers_in_Belgium
 
+### Brazil
+
+- https://www.itu.int/dms_pub/itu-t/oth/02/02/T020200001D0003PDFE.pdf
+- https://en.wikipedia.org/wiki/Telephone_numbers_in_Brazil
+
 ### Bulgaria
 
 - https://crc.bg/files/_en/bulgarian_NNP-en-2014(ver..2016).pdf
