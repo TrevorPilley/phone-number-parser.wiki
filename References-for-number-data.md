@@ -197,7 +197,7 @@ These were used as the references for the phone number data for each country.
 
 - https://avancedigital.mineco.gob.es/es-ES/Servicios/Numeracion/Documents/Descripcion_PNN.pdf
 - https://avancedigital.mineco.gob.es/es-ES/Servicios/Numeracion/Documents/Presentation_NNP_Spain.pdf
-- https://numeracionyoperadores.cnmc.es/numeracion
+- https://avancedigital.mineco.gob.es/es-ES/Servicios/Numeracion/Documents/Guia_Numeracion.pdf
 - https://en.wikipedia.org/wiki/Telephone_numbers_in_Spain
 
 ### Sweden
